@@ -36,7 +36,7 @@ jobs:
           JOBS=2
           export PREFIX WORK JOBS
 
-          "$RUNNER_TEMP/xsdk/tools/toolchain/build.sh"
+          bash "$RUNNER_TEMP/xsdk/tools/toolchain/build.sh"
 
       - name: Compilar biblioteca XSDK
         run: |
